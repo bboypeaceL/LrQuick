@@ -20,8 +20,8 @@ Adobe Lightroom Classic을 위한 macOS 사진 보정 편의 도구
 
 <br>
 
-<a href="https://github.com/bboypeaceL/LrQuick/releases">
-<img src="https://img.shields.io/badge/macOS-출시_준비_중-5CE1B3?style=for-the-badge&logo=apple&logoColor=white" alt="Download">
+<a href="https://github.com/bboypeaceL/LrQuick/releases/latest">
+  <img src="https://img.shields.io/badge/macOS-다운로드-64D8B5?style=for-the-badge&logo=apple&logoColor=white" alt="Download LrQuick">
 </a>
 
 <br><br>

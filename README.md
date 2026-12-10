@@ -18,52 +18,99 @@ Adobe Lightroom Classic을 위한 macOS 사진 보정 편의 도구
 
 [다운로드](#다운로드) · [주요 기능](#주요-기능) · [설치 방법](#설치-방법) · [개발자 후원](#개발자-후원)
 
+<br>
+
+<a href="https://github.com/bboypeaceL/LrQuick/releases">
+<img src="https://img.shields.io/badge/macOS-출시_준비_중-5CE1B3?style=for-the-badge&logo=apple&logoColor=white" alt="Download">
+</a>
+
+<br><br>
+
+<img src="./hud-preview.png" width="100%" alt="LrQuick 실제 보정 화면">
+
+*Lightroom Classic에서 LrQuick을 사용하는 모습*
+
 </div>
 
 ---
 
-## LrQuick 소개
+## 사진에 집중하세요.
 
 LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 더욱 빠르고 편리하게 수행할 수 있도록 개발된 macOS 전용 프로그램입니다.
 
-마우스로 슬라이더를 하나씩 조절하는 번거로움을 줄이고, 사진과 보정 작업에 더욱 집중할 수 있도록 도와줍니다.
+보정할 항목의 단축키를 누르고 마우스 휠을 움직이세요.
+
+복잡한 조작 없이 사진을 보면서 보정할 수 있습니다.
 
 ## 주요 기능
 
-### ⌨️ Speed Keys
+| Speed Keys | HUD Settings | Mouse Settings |
+|:---:|:---:|:---:|
+| <img src="./speed-keys.png" width="260"> | <img src="./hud-settings.png" width="260"> | <img src="./mouse-settings.png" width="260"> |
+| 사용자 지정 단축키 | 실시간 보정값 표시 | 마우스 및 트랙패드 제어 |
+| 항목별 조절 단위 설정 | 위치 및 크기 설정 | 제스처 및 초기화 설정 |
 
-- 키보드 단축키를 이용한 빠른 사진 보정
-- 사용자 지정 단축키
-- 보정 항목별 조절 단위 설정
-- 보정 항목별 활성화 및 비활성화
+### Speed Keys — 더 빠른 보정
 
-### 🖥️ HUD
+- 색온도, 색조, 노출, 대비 등 13개 보정 항목
+- 자유로운 단축키 변경
+- 항목별 보정 단위 설정
+- 원하는 보정 항목만 활성화
+- 마우스 휠 방향 반전 지원
+
+### HUD — 사진에서 시선을 떼지 마세요
 
 - 실시간 보정값 표시
-- 사용자 지정 HUD 설정
-- 작업 흐름을 방해하지 않는 인터페이스
+- 표시 위치 및 모니터 선택
+- 글자 크기와 배경 불투명도 설정
+- 표시 유지 시간 설정
+- 보정값 참고 막대 표시
 
-### 🖱️ Mouse Control
+### Mouse Control — 익숙한 장비 그대로
 
-- 마우스를 활용한 편리한 보정 조작
-- 사용자 지정 마우스 설정
+- 일반 마우스 휠 보정
+- 휠 버튼 클릭으로 보정값 초기화
+- Mac 트랙패드 상하 스와이프 보정
+- 두 손가락 더블 터치 초기화
+- 사용자 지정 제스처 감도
 
-### ⚡ Auto Connect
+※ Magic Mouse의 가운데 더블 터치 기능은 실험 기능입니다.
 
-- Lightroom Classic 실행 시 LrQuick 자동 실행
-- Lightroom Classic 자동 연결
-- Lightroom Classic 종료 시 LrQuick 자동 종료
+---
 
-### 🔄 Update
+## 자연스러운 작업 흐름
 
-- 새로운 버전 자동 확인
-- 메뉴바를 통한 수동 업데이트 확인
+<table>
+<tr>
+<td width="32%" align="center">
+<img src="./menu-bar.png" width="220" alt="LrQuick 메뉴바">
+</td>
+<td>
+
+### 항상 가까이, 메뉴바에서
+
+- Lightroom Classic 자동 실행 연동
+- Lightroom 자동 연결
+- Speed Keys 빠른 활성화 및 비활성화
+- 환경설정 및 macOS 권한 확인
+- 자동 및 수동 업데이트 확인
+- Lightroom 종료 시 LrQuick 자동 종료
+
+별도의 복잡한 실행 과정 없이 사진 보정에 집중할 수 있습니다.
+
+</td>
+</tr>
+</table>
+
+---
 
 ## 다운로드
 
 > LrQuick v1.0.0 정식 출시 준비 중입니다.
 
-[GitHub Releases](https://github.com/bboypeaceL/LrQuick/releases)
+정식 설치 파일은 GitHub Releases에서 제공될 예정입니다.
+
+[GitHub Releases 바로가기](https://github.com/bboypeaceL/LrQuick/releases)
 
 ## 지원 환경
 
@@ -71,8 +118,9 @@ LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 �
 |---|---|
 | 운영체제 | macOS |
 | 프로세서 | Apple Silicon |
-| 프로그램 | Adobe Lightroom Classic |
-| 설치 방식 | PKG 설치 패키지 |
+| 지원 프로그램 | Adobe Lightroom Classic |
+| 설치 방식 | PKG |
+| 설치 파일 크기 | 약 31MB |
 | 사용 언어 | 한국어 |
 | 사용 비용 | 무료 |
 
@@ -80,40 +128,56 @@ Intel Mac 및 세부 macOS 버전별 호환성은 아직 검증되지 않았습�
 
 ## 설치 방법
 
-1. LrQuick 설치 패키지를 다운로드합니다.
+1. LrQuick PKG 설치 파일을 다운로드합니다.
 2. Lightroom Classic을 종료합니다.
 3. PKG 설치 파일을 실행합니다.
 4. Lightroom Classic을 실행합니다.
 5. 손쉬운 사용 및 입력 모니터링 권한을 허용합니다.
 6. LrQuick 재시작 및 연결 버튼을 누릅니다.
 
-상세 설치 방법과 사용자 설명서는 정식 출시와 함께 제공될 예정입니다.
+플러그인이 비활성화되어 있다면 Lightroom 플러그인 관리자에서 LrQuick을 활성화해 주세요.
+
+현재 설치 파일은 Apple 공증을 받지 않은 상태입니다. 상세 설치 안내 및 사용자 설명서는 정식 출시와 함께 제공될 예정입니다.
+
+---
 
 ## 개발자 후원
 
+<div align="center">
+
+### ☕ 개발자에게 커피 한 잔
+
 LrQuick v1.0.0의 모든 기능은 무료입니다.
 
-개인 및 상업적 사진 보정 작업에 자유롭게 사용할 수 있습니다.
+개인 및 상업적 사진 보정 작업에 사용할 수 있습니다.
 
-LrQuick이 여러분의 사진 보정 작업에 도움이 되었다면 개발자에게 커피 한 잔을 선물해 주세요.
+LrQuick이 여러분의 사진 보정에 도움이 되셨나요?
 
 여러분의 작은 응원이 지속적인 개발과 업데이트에 큰 힘이 됩니다.
 
-후원 여부와 관계없이 모든 기능을 이용하실 수 있습니다.
+**후원 여부와 관계없이 모든 기능을 무료로 이용하실 수 있습니다.**
+
+</div>
+
+---
 
 ## 오픈소스 라이선스
 
 LrQuick은 여러 오픈소스 라이브러리를 사용합니다.
 
-각 라이브러리의 라이선스 및 관련 자료는 프로그램 내 오픈소스 라이선스 메뉴에서 확인할 수 있습니다.
+각 라이브러리의 라이선스와 관련 자료는 프로그램 내 오픈소스 라이선스 메뉴에서 확인할 수 있습니다.
 
 ## 문의 및 버그 제보
 
-[GitHub Issues](https://github.com/bboypeaceL/LrQuick/issues)
+사용 중 불편한 사항이나 개선 의견은 GitHub Issues를 통해 전달해 주세요.
+
+[문의 및 버그 제보](https://github.com/bboypeaceL/LrQuick/issues)
 
 ---
 
 <div align="center">
+
+<img src="./LrQuick.png" width="65" alt="LrQuick Logo">
 
 **LrQuick**
 

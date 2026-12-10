@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./LrQuick.png" width="140" alt="LrQuick Logo">
+
 # LrQuick
 
 ### 사진 보정에 속도를 더하다.

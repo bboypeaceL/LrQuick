@@ -7,11 +7,11 @@
 
 ### 사진 보정에 속도를 더하다.
 
-Adobe Lightroom Classic을 위한 macOS 사진 보정 편의 도구
+Adobe Lightroom Classic을 위한 macOS 및 Windows 사진 보정 편의 도구
 
-![Version](https://img.shields.io/badge/Version-1.0.0-5CE1B3)
-![Platform](https://img.shields.io/badge/Platform-macOS-black)
-![Architecture](https://img.shields.io/badge/Apple-Silicon-gray)
+![Version](https://img.shields.io/badge/macOS-1.0.1-5CE1B3)
+![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-black)
+![Architecture](https://img.shields.io/badge/Apple%20Silicon%20%7C%20x64-gray)
 ![Price](https://img.shields.io/badge/Price-Free-5CE1B3)
 
 **더 적은 클릭. 더 빠른 보정. 더 편리한 작업.**
@@ -23,6 +23,11 @@ Adobe Lightroom Classic을 위한 macOS 사진 보정 편의 도구
 <a href="https://github.com/bboypeaceL/LrQuick/releases/latest">
   <img src="https://img.shields.io/badge/macOS-다운로드-64D8B5?style=for-the-badge&logo=apple&logoColor=white" alt="Download LrQuick">
 </a>
+
+<a href="https://github.com/bboypeaceL/LrQuick/releases/tag/windows-v1.0.0">
+  <img src="https://img.shields.io/badge/Windows-다운로드-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Download">
+</a>
+
 
 <br><br>
 
@@ -36,7 +41,7 @@ Adobe Lightroom Classic을 위한 macOS 사진 보정 편의 도구
 
 ## 사진에 집중하세요.
 
-LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 더욱 빠르고 편리하게 수행할 수 있도록 개발된 macOS 전용 프로그램입니다.
+LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 더욱 빠르고 편리하게 수행할 수 있도록 개발된 macOS 및 Windows 지원 프로그램입니다.
 
 보정할 항목의 단축키를 누르고 마우스 휠을 움직이세요.
 
@@ -87,12 +92,12 @@ LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 �
 </td>
 <td>
 
-### 항상 가까이, 메뉴바에서
+### 항상 가까이, 메뉴바와 시스템 트레이에서
 
 - Lightroom Classic 자동 실행 연동
 - Lightroom 자동 연결
 - Speed Keys 빠른 활성화 및 비활성화
-- 환경설정 및 macOS 권한 확인
+- 환경설정 및 macOS 권한 확인(Mac 전용)
 - 자동 및 수동 업데이트 확인
 - Lightroom 종료 시 LrQuick 자동 종료
 
@@ -106,13 +111,28 @@ LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 �
 
 ## 다운로드
 
-> LrQuick v1.0.0 정식 출시 준비 중입니다.
+### Windows v1.0.0
 
-정식 설치 파일은 GitHub Releases에서 제공될 예정입니다.
+- Windows 11 x64 대상
+- Python 별도 설치 불필요
+- Setup.exe 설치 방식
+- Parallels Windows 11 ARM의 x64 에뮬레이션 환경에서 검증 완료
+- 실제 Intel 및 AMD PC 호환성 검증 예정
+
+[Windows v1.0.0 다운로드](https://github.com/bboypeaceL/LrQuick/releases/tag/windows-v1.0.0)
+
+### macOS
+
+
+> LrQuick macOS v1.0.1
+
+정식 설치 파일은 GitHub Releases에서 제공합니다.
 
 [GitHub Releases 바로가기](https://github.com/bboypeaceL/LrQuick/releases)
 
 ## 지원 환경
+
+### macOS
 
 | 항목 | 지원 환경 |
 |---|---|
@@ -128,6 +148,8 @@ Intel Mac 및 세부 macOS 버전별 호환성은 아직 검증되지 않았습�
 
 ## 설치 방법
 
+### macOS
+
 1. LrQuick PKG 설치 파일을 다운로드합니다.
 2. Lightroom Classic을 종료합니다.
 3. PKG 설치 파일을 실행합니다.
@@ -139,7 +161,20 @@ Intel Mac 및 세부 macOS 버전별 호환성은 아직 검증되지 않았습�
 
 현재 설치 파일은 Apple 공증을 받지 않은 상태입니다. 상세 설치 안내 및 사용자 설명서는 정식 출시와 함께 제공될 예정입니다.
 
-### 사용자 설명서
+### Windows
+
+1. Windows용 Setup.exe 설치 파일을 다운로드합니다.
+2. Lightroom Classic을 종료합니다.
+3. 설치 파일을 실행합니다.
+4. Lightroom Classic을 실행합니다.
+5. 시스템 트레이에서 LrQuick을 확인합니다.
+
+플러그인이 비활성화되어 있다면 Lightroom 플러그인 관리자에서 활성화해 주세요.
+
+Windows 버전은 코드 서명되지 않은 버전입니다.
+Mac 트랙패드 및 Magic Mouse 전용 터치 제스처는 지원하지 않습니다.
+
+### 사용자 설명서 (macOS)
 
 📖 [LrQuick v1.0.0 사용자 설명서 (PDF)](./LrQuick_v1.0.0_User_Guide_KO.pdf)
 

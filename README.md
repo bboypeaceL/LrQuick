@@ -117,7 +117,7 @@ LrQuick은 Adobe Lightroom Classic에서 반복되는 사진 보정 작업을 �
 - Python 별도 설치 불필요
 - Setup.exe 설치 방식
 - Parallels Windows 11 ARM의 x64 에뮬레이션 환경에서 검증 완료
-- 실제 Intel 및 AMD PC 호환성 검증 예정
+- Intel 및 AMD PC 호환성 검증 완료
 
 [Windows v1.0.0 다운로드](https://github.com/bboypeaceL/LrQuick/releases/tag/windows-v1.0.0)
 
